@@ -1,0 +1,13 @@
+.DS_Store
+build/
+DerivedData/
+ipa_out/
+*.ipa
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.dSYM.zip
+*.dSYM

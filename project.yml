@@ -23,8 +23,23 @@ targets:
       - path: Shared
     info:
       path: SukoonApp/Info.plist
+      properties:
+        CFBundleDisplayName: سُكون
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        CFBundleLocalizations:
+          - ar
+          - en
+        NSPhotoLibraryUsageDescription: لاختيار صورة مخصصة وعرضها داخل ويدجت الصور والاقتباسات.
     entitlements:
       path: SukoonApp/SukoonApp.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.sukoon.widgets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sukoon.widgets
@@ -43,8 +58,17 @@ targets:
       - path: Shared
     info:
       path: SukoonWidgetsExtension/Info.plist
+      properties:
+        CFBundleDisplayName: سُكون ويدجيت
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
     entitlements:
       path: SukoonWidgetsExtension/SukoonWidgetsExtension.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.sukoon.widgets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sukoon.widgets.extension
